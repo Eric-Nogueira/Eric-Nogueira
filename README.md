@@ -1,46 +1,44 @@
-<h1 align="left">Olá 👋 Como vai?</h1>
+![Contador de visitas do perfil](https://komarev.com/ghpvc/?username=Eric-Nogueira&color=006bed)
 
-###
+## Sobre mim
 
-<p align="left">Me chamo Eric e eu sou um técnico (cursando) em informática para internet pelo Instituto Federal Baiano de Guanambi, na Bahia.</p>
+- 🎓 Técnico em Informática p/ Internet - Instituto Federal de Educação, Ciência e Tecnologia Baiano - Campus Guanambi.
+- 💼 Trabalhando como {stack em que você trabalhar} na {empresa}.
+- 🌱 Aprendendo mais sobre {tecnologias que você está aprendendo}.
 
-###
+## Minhas Skills
 
-<h2 align="left">Sobre</h2>
+**Aplicações e dados**
 
-###
+![C](https://img.shields.io/badge/-C-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
+![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python&logoColor=007396)
+![Django](https://img.shields.io/badge/-Django-333333?style=flat&logo=django)
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
+![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
+![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=css&logoColor=1572B6)
+![Flutter](https://img.shields.io/badge/-Flutter-333333?style=flat&logo=Flutter)
+![Dart](https://img.shields.io/badge/-Dart-333333?style=flat&logo=dart)
+![PHP](https://img.shields.io/badge/-PHP-333333?style=flat&logo=php)
+![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
 
-<p align="left">✨ Desenvolvendo desde 2024<br>📚 Aprendendo PHP e SQL<br>🎯 Objetivos: me tornar desenvolvedor fullstack ou professsor da área de informática<br></p>
+**DevOps**
 
-###
----
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eric-Nogueira&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Eric-Nogueira&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
 
----
+**Ferramentas de desenvolvimento**
 
-<h2 align="left">Tecnologias👨‍💻</h2>
+![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat)
+![Eclipse](https://img.shields.io/badge/-Eclipse-333333?style=flat&logo=eclipse-ide&logoColor=2C2255)
+![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma&logoColor=007ACC)
 
-###
+<br/>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="40" alt="HTML5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="40" alt="CSS3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="figma logo"  />
-</div>
+<a href="https://github.com/Eric-Nogueira" title="Perfil de Eric">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Eric-Nogueira&theme=dracula&show_icons=true" alt="Estatísticas do GitHub" />
+</a>
 
-###
+## Onde me encontrar
+
+[![Gmail Badge](https://img.shields.io/badge/-enougs123gbi@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white)](mailto:enougs123gbi@gmail.com)
+[![GitHub](https://img.shields.io/github/followers/Eric-Nogueira?label=follow&style=social)](https://github.com/Eric-Nogueira)
