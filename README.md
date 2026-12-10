@@ -3,8 +3,6 @@
 ## Sobre mim
 
 - 🎓 Técnico em Informática p/ Internet - Instituto Federal de Educação, Ciência e Tecnologia Baiano - Campus Guanambi.
-- 💼 Trabalhando como {stack em que você trabalhar} na {empresa}.
-- 🌱 Aprendendo mais sobre {tecnologias que você está aprendendo}.
 
 ## Minhas Skills
 
